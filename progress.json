@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:29:11.608Z",
+  "generated_at": "2026-11-28T17:30:47.069Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -2904,9 +2904,9 @@
       "url": "https://www.deep-ml.com/problems/27",
       "path": "problems/0027-transformation-matrix-from-basis-b-to-c",
       "first_solved_at": "2026-11-28T17:29:10.455Z",
-      "last_pushed_at": "2026-11-28T17:29:10.455Z",
+      "last_pushed_at": "2026-11-28T17:30:46.095Z",
       "language": "python",
-      "lines": 6
+      "lines": 8
     }
   }
 }
