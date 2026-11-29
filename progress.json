@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:57:57.543Z",
+  "generated_at": "2026-11-29T12:58:17.443Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -2917,7 +2917,7 @@
       "url": "https://www.deep-ml.com/problems/51",
       "path": "problems/0051-optimal-string-alignment-distance",
       "first_solved_at": "2026-11-29T12:57:12.581Z",
-      "last_pushed_at": "2026-11-29T12:57:56.714Z",
+      "last_pushed_at": "2026-11-29T12:58:16.582Z",
       "language": "python",
       "lines": 29
     }

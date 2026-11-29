@@ -12,12 +12,12 @@ def OSA(source: str, target: str) -> torch.Tensor:
             cost = 0 if source[i - 1] == target[j - 1] else 1
 
             dp[i, j] = min(
-                dp[i - 1, j] + 1,        # Deletion
-                dp[i, j - 1] + 1,        # Insertion
-                dp[i - 1, j - 1] + cost  # Substitution
+                dp[i - 1, j] + 1,     
+                dp[i, j - 1] + 1,     
+                dp[i - 1, j - 1] + cost 
             )
 
-            # Transposition of two adjacent characters
+            
             if (
                 i > 1
                 and j > 1
