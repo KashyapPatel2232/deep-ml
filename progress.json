@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:07:42.263Z",
+  "generated_at": "2026-11-29T13:09:38.792Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -2930,7 +2930,7 @@
       "url": "https://www.deep-ml.com/math-problems/122",
       "path": "math/0122-matrix-completion-and-missing-values",
       "first_solved_at": "2026-11-29T13:07:41.297Z",
-      "last_pushed_at": "2026-11-29T13:07:41.297Z"
+      "last_pushed_at": "2026-11-29T13:09:38.028Z"
     }
   }
 }
