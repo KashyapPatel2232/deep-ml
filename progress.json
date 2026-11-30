@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:09:38.792Z",
+  "generated_at": "2026-11-30T13:50:55.971Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -2931,6 +2931,19 @@
       "path": "math/0122-matrix-completion-and-missing-values",
       "first_solved_at": "2026-11-29T13:07:41.297Z",
       "last_pushed_at": "2026-11-29T13:09:38.028Z"
+    },
+    "problem:80": {
+      "kind": "problem",
+      "id": "80",
+      "title": "Normal Distribution PDF Calculator",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/80",
+      "path": "problems/0080-normal-distribution-pdf-calculator",
+      "first_solved_at": "2026-11-30T13:50:55.255Z",
+      "last_pushed_at": "2026-11-30T13:50:55.255Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
