@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**232** solved · 182 problems · 14 labs · 36 math
+**233** solved · 183 problems · 14 labs · 36 math
 
 ![Coverage](./coverage.svg)
 
@@ -176,6 +176,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Single Neuron with Backpropagation](https://www.deep-ml.com/problems/25) | medium | 2026-09-30 | [solution](problems/0025-single-neuron-with-backpropagation) |
 | [Temperature Sampling](https://www.deep-ml.com/problems/378) | medium | 2026-11-13 | [solution](problems/0378-temperature-sampling) |
 | [Tensor Puzzle: Sequence Mask by Lengths](https://www.deep-ml.com/problems/1281) | medium | 2026-10-15 | [solution](problems/1281-tensor-puzzle-sequence-mask-by-lengths) |
+| [The Pattern Weaver's Code](https://www.deep-ml.com/problems/89) | medium | 2026-11-30 | [solution](problems/0089-the-pattern-weaver-s-code) |
 | [Tokens-per-Second Throughput from Inference Intervals](https://www.deep-ml.com/problems/1032) | medium | 2026-10-23 | [solution](problems/1032-tokens-per-second-throughput-from-inference-intervals) |
 | [Top-p (Nucleus) Sampling](https://www.deep-ml.com/problems/383) | medium | 2026-11-13 | [solution](problems/0383-top-p-nucleus-sampling) |
 | [Train Bigram Language Model as a Neural Network](https://www.deep-ml.com/problems/988) | medium | 2026-11-07 | [solution](problems/0988-train-bigram-language-model-as-a-neural-network) |
