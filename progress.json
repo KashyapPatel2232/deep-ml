@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:16:52.072Z",
+  "generated_at": "2026-12-02T13:20:41.630Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3019,9 +3019,9 @@
       "url": "https://www.deep-ml.com/problems/70",
       "path": "problems/0070-calculate-image-brightness",
       "first_solved_at": "2026-12-02T13:16:51.076Z",
-      "last_pushed_at": "2026-12-02T13:16:51.076Z",
+      "last_pushed_at": "2026-12-02T13:20:40.547Z",
       "language": "python",
-      "lines": 20
+      "lines": 32
     }
   }
 }
