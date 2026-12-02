@@ -1,16 +1,16 @@
-import numpy as np
-def matrix_determinant_and_trace(matrix: list[list[float]]) -> tuple[float, float]:
+import torch
+
+def matrix_determinant_and_trace(matrix: torch.Tensor) -> tuple[torch.Tensor, torch.Tensor]:
     """
     Compute the determinant and trace of a square matrix.
     
     Args:
-        matrix: A square matrix (n x n) represented as list of lists
+        matrix: A square matrix (n x n) as a torch.Tensor
     
     Returns:
-        Tuple of (determinant, trace)
+        Tuple of (determinant, trace) as torch.Tensors
     """
     # Your code here
-    matrix = np.asarray(matrix)
-    determinant = np.linalg.det(matrix)
-    trace = np.trace(matrix)
+    determinant = torch.linalg.det(matrix)
+    trace = torch.trace(matrix)
     return determinant, trace
