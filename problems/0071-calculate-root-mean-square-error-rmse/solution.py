@@ -1,13 +1,24 @@
+import torch
+import torch.nn.functional as F
 
-import numpy as np
+def rmse(y_true: torch.Tensor, y_pred: torch.Tensor) -> float:
+    """
+    Calculate Root Mean Square Error (RMSE) between actual and predicted values.
 
-def rmse(y_true, y_pred):
+    Args:
+        y_true: Tensor of actual values.
+        y_pred: Tensor of predicted values.
+
+    Returns:
+        RMSE value rounded to three decimal places.
+    """
     # Write your code here
-    y_pred = np.asarray(y_pred)
-    y_true = np.asarray(y_true)
-    if y_pred.shape != y_true.shape:
+    if y_true.shape != y_pred.shape:
         raise ValueError()
-    if y_pred.size == 0 or y_true.size == 0:
+    if y_true.numel() == 0 or y_pred.numel() == 0:
         raise ValueError()
-    rmse_res = np.sqrt(np.mean((y_pred - y_true)**2))
-    return round(rmse_res,3)
+
+    y_true = y_true.float()
+    y_pred = y_pred.float()
+    rmse_val = torch.sqrt(F.mse_loss(y_pred, y_true))
+    return round(rmse_val.item(), 3)
