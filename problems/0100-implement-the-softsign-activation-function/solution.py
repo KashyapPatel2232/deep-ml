@@ -1,14 +1,15 @@
-def softsign(x: float) -> float:
+import torch
+
+def softsign(x: torch.Tensor) -> torch.Tensor:
     """
     Implements the Softsign activation function.
 
     Args:
-        x (float): Input value
+        x (torch.Tensor): Input tensor
 
     Returns:
-        float: The Softsign of the input
+        torch.Tensor: The Softsign of the input
     """
     # Your code here
-
-    result = x / (abs(x) + 1)
-    return round(result, 4)
+    result = x / (torch.abs(x) + torch.tensor(1, dtype = x.dtype, device = x.device))
+    return torch.round(result, decimals=4)
