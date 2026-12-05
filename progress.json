@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:28:16.710Z",
+  "generated_at": "2026-12-05T14:57:49.991Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3046,6 +3046,19 @@
       "path": "problems/0100-implement-the-softsign-activation-function",
       "first_solved_at": "2026-12-04T16:24:42.069Z",
       "last_pushed_at": "2026-12-04T16:28:15.575Z",
+      "language": "python",
+      "lines": 15
+    },
+    "problem:93": {
+      "kind": "problem",
+      "id": "93",
+      "title": "Calculate Mean Absolute Error (MAE)",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/93",
+      "path": "problems/0093-calculate-mean-absolute-error-mae",
+      "first_solved_at": "2026-12-05T14:57:49.313Z",
+      "last_pushed_at": "2026-12-05T14:57:49.313Z",
       "language": "python",
       "lines": 15
     }
