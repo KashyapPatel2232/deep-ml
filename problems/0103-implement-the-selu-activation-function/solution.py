@@ -1,13 +1,14 @@
-import numpy as np
-def selu(x: float) -> float:
+import torch
+
+def selu(x: torch.Tensor) -> torch.Tensor:
     """
     Implements the SELU (Scaled Exponential Linear Unit) activation function.
 
     Args:
-        x: Input value
+        x: Input tensor
 
     Returns:
-        SELU activation value
+        SELU activation tensor
     """
     alpha = 1.6732632423543772
     scale = 1.0507009873554804
@@ -15,5 +16,5 @@ def selu(x: float) -> float:
     if x>0:
         return scale*x
     else:
-        return scale * alpha * (np.exp(x) - 1)
+        return scale * alpha * (torch.exp(x) - 1)
     return None
