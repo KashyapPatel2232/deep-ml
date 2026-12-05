@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:57:49.991Z",
+  "generated_at": "2026-12-05T14:59:46.592Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3058,7 +3058,7 @@
       "url": "https://www.deep-ml.com/problems/93",
       "path": "problems/0093-calculate-mean-absolute-error-mae",
       "first_solved_at": "2026-12-05T14:57:49.313Z",
-      "last_pushed_at": "2026-12-05T14:57:49.313Z",
+      "last_pushed_at": "2026-12-05T14:59:45.946Z",
       "language": "python",
       "lines": 15
     }
