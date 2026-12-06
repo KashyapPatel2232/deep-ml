@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**244** solved · 194 problems · 14 labs · 36 math · 0 intuition
+**245** solved · 194 problems · 14 labs · 36 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -266,6 +266,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix Completion and Missing Values](https://www.deep-ml.com/math-problems/122) | hard | 2026-11-29 | [solution](math/0122-matrix-completion-and-missing-values) |
 | [Matrix Decompositions: LU and QR](https://www.deep-ml.com/math-problems/15) | hard | 2026-10-23 | [solution](math/0015-matrix-decompositions-lu-and-qr) |
 | [Maximum Likelihood and MAP](https://www.deep-ml.com/math-problems/26) | hard | 2026-10-15 | [solution](math/0026-maximum-likelihood-and-map) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Colors into numbers](https://www.deep-ml.com/intuition/colors-into-numbers) | easy | 2026-12-06 | [solution](intuition/colors-into-numbers-colors-into-numbers) |
 
 ---
 
