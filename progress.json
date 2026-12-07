@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:07:38.168Z",
+  "generated_at": "2026-12-07T17:06:53.517Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3165,6 +3165,19 @@
       "last_pushed_at": "2026-12-07T06:07:37.478Z",
       "language": "python",
       "lines": 31
+    },
+    "problem:1260": {
+      "kind": "problem",
+      "id": "1260",
+      "title": "SmoothQuant: Migration Scales for W8A8",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1260",
+      "path": "problems/1260-smoothquant-migration-scales-for-w8a8",
+      "first_solved_at": "2026-12-07T17:06:52.581Z",
+      "last_pushed_at": "2026-12-07T17:06:52.581Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**249** solved · 197 problems · 14 labs · 36 math · 2 intuition
+**250** solved · 198 problems · 14 labs · 36 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -208,6 +208,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Pre-allocated Sliding KV Cache Update](https://www.deep-ml.com/problems/1011) | hard | 2026-11-16 | [solution](problems/1011-pre-allocated-sliding-kv-cache-update) |
 | [Pre-Norm GPT Transformer Block Forward Pass](https://www.deep-ml.com/problems/1056) | hard | 2026-11-13 | [solution](problems/1056-pre-norm-gpt-transformer-block-forward-pass) |
 | [Simplified GPTQ: Sequential Quantization with Error Compensation](https://www.deep-ml.com/problems/1257) | hard | 2026-11-22 | [solution](problems/1257-simplified-gptq-sequential-quantization-with-error-compensation) |
+| [SmoothQuant: Migration Scales for W8A8](https://www.deep-ml.com/problems/1260) | hard | 2026-12-07 | [solution](problems/1260-smoothquant-migration-scales-for-w8a8) |
 | [Train a Simple GAN on 1D Gaussian Data](https://www.deep-ml.com/problems/174) | hard | 2026-10-28 | [solution](problems/0174-train-a-simple-gan-on-1d-gaussian-data) |
 
 ## Labs
