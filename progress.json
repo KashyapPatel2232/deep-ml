@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:49:20.397Z",
+  "generated_at": "2026-12-07T06:06:57.735Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3152,6 +3152,19 @@
       "last_pushed_at": "2026-12-07T05:49:19.690Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:223": {
+      "kind": "problem",
+      "id": "223",
+      "title": "QLoRA: Quantized Low-Rank Adaptation Forward Pass",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/223",
+      "path": "problems/0223-qlora-quantized-low-rank-adaptation-forward-pass",
+      "first_solved_at": "2026-12-07T06:06:57.081Z",
+      "last_pushed_at": "2026-12-07T06:06:57.081Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }
