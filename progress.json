@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:06:53.517Z",
+  "generated_at": "2026-12-07T17:13:23.781Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3178,6 +3178,19 @@
       "last_pushed_at": "2026-12-07T17:06:52.581Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:1261": {
+      "kind": "problem",
+      "id": "1261",
+      "title": "Fake Quantization with Straight-Through Estimator",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1261",
+      "path": "problems/1261-fake-quantization-with-straight-through-estimator",
+      "first_solved_at": "2026-12-07T17:13:22.894Z",
+      "last_pushed_at": "2026-12-07T17:13:22.894Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
