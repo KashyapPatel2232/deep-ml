@@ -1,37 +1,31 @@
-import numpy as np
+import torch
 
 def qlora_forward(
-    x: list[list[float]],
-    quantized_W: list[list[int]],
+    x: torch.Tensor,
+    quantized_W: torch.Tensor,
     scale: float,
     zero_point: float,
-    A: list[list[float]],
-    B: list[list[float]],
+    A: torch.Tensor,
+    B: torch.Tensor,
     alpha: float = 1.0
-) -> list[list[float]]:
+) -> torch.Tensor:
     """
-    QLoRA forward pass with 4-bit quantized frozen weights.
+    QLoRA forward pass with quantized frozen weights using PyTorch.
     
     Args:
-        x: Input matrix (batch_size x in_features)
-        quantized_W: 4-bit quantized weights (in_features x out_features)
-                     Values are integers that need to be dequantized
+        x: Input tensor (batch_size x in_features)
+        quantized_W: 4-bit quantized weights as integers (in_features x out_features)
         scale: Quantization scale factor
-        zero_point: Quantization zero point for dequantization
-        A: LoRA matrix A (rank x out_features) - full precision
-        B: LoRA matrix B (in_features x rank) - full precision
+        zero_point: Quantization zero point
+        A: LoRA matrix A (rank x out_features)
+        B: LoRA matrix B (in_features x rank)
         alpha: LoRA scaling factor
         
     Returns:
-        Output matrix (batch_size x out_features)
+        Output tensor (batch_size x out_features)
     """
     # Your code here
-    x = np.asarray(x)
-    quantized_W = np.asarray(quantized_W)
-    zero_point = np.asarray(zero_point)
-    A = np.asarray(A)
-    B = np.asarray(B)
     r = A.shape[0]
     W = quantized_W * scale + zero_point
     output = (x @ W) + (alpha / r) * (x @ B @ A)
-    return output.tolist()
+    return output
