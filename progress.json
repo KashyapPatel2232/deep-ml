@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:45:50.447Z",
+  "generated_at": "2026-12-07T17:57:08.548Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3202,6 +3202,19 @@
       "path": "math/0682-scaling-efficiency-across-n-gpus",
       "first_solved_at": "2026-12-07T17:45:49.406Z",
       "last_pushed_at": "2026-12-07T17:45:49.406Z"
+    },
+    "intuition:tenth-mention": {
+      "kind": "intuition",
+      "id": "tenth-mention",
+      "title": "The tenth mention",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/tenth-mention",
+      "path": "intuition/tenth-mention-the-tenth-mention",
+      "first_solved_at": "2026-12-07T17:57:07.847Z",
+      "last_pushed_at": "2026-12-07T17:57:07.847Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
