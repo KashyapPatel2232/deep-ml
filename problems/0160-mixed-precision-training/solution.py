@@ -1,21 +1,24 @@
-import torch
+from tinygrad.tensor import Tensor
+from tinygrad import dtypes
 
 class MixedPrecision:
     def __init__(self, loss_scale: float = 1024.0):
         self.loss_scale = loss_scale
 
-    def forward(self, weights: torch.Tensor, inputs: torch.Tensor, targets: torch.Tensor) -> float:
-        w16 = weights.to(torch.float16)
-        x16 = inputs.to(torch.float16)
-        t16 = targets.to(torch.float16)
+    def forward(self, weights: Tensor, inputs: Tensor, targets: Tensor) -> float:
+        w16 = weights.cast(dtypes.float16)
+        x16 = inputs.cast(dtypes.float16)
+        t16 = targets.cast(dtypes.float16)
 
         predictions = x16 @ w16
-        mse_loss = torch.mean((predictions - t16) ** 2)
+        mse_loss = ((predictions - t16) ** 2).mean()
 
         return float(mse_loss.item()) * self.loss_scale
 
-    def backward(self, gradients: torch.Tensor) -> torch.Tensor:
-        if not torch.isfinite(gradients).all():
-            return torch.zeros_like(gradients, dtype=torch.float32)
+    def backward(self, gradients: Tensor) -> Tensor:
+        has_nan = (gradients != gradients).any().item()
+        has_inf = (gradients.abs() == float("inf")).any().item()
+        if has_nan or has_inf:
+            return Tensor.zeros(*gradients.shape, dtype=dtypes.float32)
 
-        return gradients.to(torch.float32) / self.loss_scale
+        return gradients.cast(dtypes.float32) / self.loss_scale

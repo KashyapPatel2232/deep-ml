@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:49:58.545Z",
+  "generated_at": "2026-12-08T16:51:02.511Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3225,9 +3225,9 @@
       "url": "https://www.deep-ml.com/problems/160",
       "path": "problems/0160-mixed-precision-training",
       "first_solved_at": "2026-12-08T05:33:08.869Z",
-      "last_pushed_at": "2026-12-08T16:49:57.583Z",
+      "last_pushed_at": "2026-12-08T16:51:01.281Z",
       "language": "python",
-      "lines": 21
+      "lines": 24
     },
     "problem:742": {
       "kind": "problem",
