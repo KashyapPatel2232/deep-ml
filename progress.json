@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:33:10.249Z",
+  "generated_at": "2026-12-08T16:48:51.408Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3228,6 +3228,19 @@
       "last_pushed_at": "2026-12-08T05:33:08.869Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:742": {
+      "kind": "problem",
+      "id": "742",
+      "title": "Stochastic Rounding BF16 Gradient Compression",
+      "difficulty": "medium",
+      "category": "Optimization",
+      "url": "https://www.deep-ml.com/problems/742",
+      "path": "problems/0742-stochastic-rounding-bf16-gradient-compression",
+      "first_solved_at": "2026-12-08T16:48:50.469Z",
+      "last_pushed_at": "2026-12-08T16:48:50.469Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
