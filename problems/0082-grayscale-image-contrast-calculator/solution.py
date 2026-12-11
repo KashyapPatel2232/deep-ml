@@ -1,10 +1,12 @@
-import numpy as np
+import torch
 
-def calculate_contrast(img) -> int:
+def calculate_contrast(img: torch.Tensor) -> float:
     """
     Calculate the contrast of a grayscale image.
     Args:
-        img (numpy.ndarray): 2D array representing a grayscale image with pixel values between 0 and 255.
+        img (torch.Tensor): 2D tensor representing a grayscale image with pixel values between 0 and 255.
+    Returns:
+        float: Contrast value rounded to 3 decimal places.
     """
     # Your code here
-    return np.max(img) - np.min(img)
+    return (torch.max(img) - torch.min(img)).item()
