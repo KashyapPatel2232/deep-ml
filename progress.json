@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:42:40.031Z",
+  "generated_at": "2026-12-11T17:46:24.296Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3277,9 +3277,9 @@
       "url": "https://www.deep-ml.com/problems/95",
       "path": "problems/0095-calculate-the-phi-coefficient",
       "first_solved_at": "2026-12-11T17:42:39.194Z",
-      "last_pushed_at": "2026-12-11T17:42:39.194Z",
+      "last_pushed_at": "2026-12-11T17:46:23.193Z",
       "language": "python",
-      "lines": 20
+      "lines": 21
     }
   }
 }
