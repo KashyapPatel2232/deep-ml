@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**261** solved · 204 problems · 14 labs · 40 math · 3 intuition
+**262** solved · 204 problems · 14 labs · 40 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -286,6 +286,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Colors into numbers](https://www.deep-ml.com/intuition/colors-into-numbers) | easy | 2026-12-06 | [solution](intuition/colors-into-numbers-colors-into-numbers) |
+| [Fix the colors](https://www.deep-ml.com/intuition/fix-the-colors) | easy | 2026-12-13 | [solution](intuition/fix-the-colors-fix-the-colors) |
 | [The tenth mention](https://www.deep-ml.com/intuition/tenth-mention) | easy | 2026-12-07 | [solution](intuition/tenth-mention-the-tenth-mention) |
 | [Which words matter?](https://www.deep-ml.com/intuition/which-words-matter) | easy | 2026-12-07 | [solution](intuition/which-words-matter-which-words-matter) |
 

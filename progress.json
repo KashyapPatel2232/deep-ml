@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T06:36:32.221Z",
+  "generated_at": "2026-12-13T10:57:15.381Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3313,6 +3313,19 @@
       "path": "math/0567-gaussian-filtering-separability-sigma-versus-kernel-size-and-the-cost-of-two-1-d-passes",
       "first_solved_at": "2026-12-13T06:36:31.288Z",
       "last_pushed_at": "2026-12-13T06:36:31.288Z"
+    },
+    "intuition:fix-the-colors": {
+      "kind": "intuition",
+      "id": "fix-the-colors",
+      "title": "Fix the colors",
+      "difficulty": "easy",
+      "category": "Computer vision",
+      "url": "https://www.deep-ml.com/intuition/fix-the-colors",
+      "path": "intuition/fix-the-colors-fix-the-colors",
+      "first_solved_at": "2026-12-13T10:57:14.718Z",
+      "last_pushed_at": "2026-12-13T10:57:14.718Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
