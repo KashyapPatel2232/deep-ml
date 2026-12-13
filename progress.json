@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:35:46.172Z",
+  "generated_at": "2026-12-13T06:36:32.221Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3302,6 +3302,17 @@
       "path": "math/0566-sampling-and-aliasing-why-you-blur-before-you-downsample",
       "first_solved_at": "2026-12-12T17:35:45.435Z",
       "last_pushed_at": "2026-12-12T17:35:45.435Z"
+    },
+    "math:567": {
+      "kind": "math",
+      "id": "567",
+      "title": "Gaussian Filtering: Separability, Sigma Versus Kernel Size, and the Cost of Two 1-D Passes",
+      "difficulty": "easy",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/math-problems/567",
+      "path": "math/0567-gaussian-filtering-separability-sigma-versus-kernel-size-and-the-cost-of-two-1-d-passes",
+      "first_solved_at": "2026-12-13T06:36:31.288Z",
+      "last_pushed_at": "2026-12-13T06:36:31.288Z"
     }
   }
 }
