@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:42:27.806Z",
+  "generated_at": "2026-12-13T11:44:42.981Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3349,7 +3349,7 @@
       "url": "https://www.deep-ml.com/problems/237",
       "path": "problems/0237-convert-rgb-image-to-grayscale",
       "first_solved_at": "2026-12-13T11:42:26.861Z",
-      "last_pushed_at": "2026-12-13T11:42:26.861Z",
+      "last_pushed_at": "2026-12-13T11:44:42.227Z",
       "language": "python",
       "lines": 22
     }
