@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:22:34.702Z",
+  "generated_at": "2026-12-14T16:35:11.836Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3391,6 +3391,19 @@
       "last_pushed_at": "2026-12-14T16:22:33.174Z",
       "language": "python",
       "lines": 34
+    },
+    "intuition:same-rule-everywhere": {
+      "kind": "intuition",
+      "id": "same-rule-everywhere",
+      "title": "Same rule everywhere",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/same-rule-everywhere",
+      "path": "intuition/same-rule-everywhere-same-rule-everywhere",
+      "first_solved_at": "2026-12-14T16:35:09.990Z",
+      "last_pushed_at": "2026-12-14T16:35:09.990Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
