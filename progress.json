@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:19:18.666Z",
+  "generated_at": "2026-12-14T16:22:34.702Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3388,9 +3388,9 @@
       "url": "https://www.deep-ml.com/problems/240",
       "path": "problems/0240-bilinear-image-resizing",
       "first_solved_at": "2026-12-14T16:19:17.550Z",
-      "last_pushed_at": "2026-12-14T16:19:17.550Z",
+      "last_pushed_at": "2026-12-14T16:22:33.174Z",
       "language": "python",
-      "lines": 38
+      "lines": 34
     }
   }
 }
