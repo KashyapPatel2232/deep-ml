@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**266** solved · 207 problems · 14 labs · 40 math · 5 intuition
+**267** solved · 208 problems · 14 labs · 40 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -123,6 +123,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Asymmetric Uniform Quantization with Zero-Point](https://www.deep-ml.com/problems/1254) | medium | 2026-11-19 | [solution](problems/1254-asymmetric-uniform-quantization-with-zero-point) |
 | [BatchNorm1d Forward in Eval Mode](https://www.deep-ml.com/problems/1231) | medium | 2026-10-08 | [solution](problems/1231-batchnorm1d-forward-in-eval-mode) |
 | [Beam Search Decoding](https://www.deep-ml.com/problems/385) | medium | 2026-11-17 | [solution](problems/0385-beam-search-decoding) |
+| [Bilinear Image Resizing](https://www.deep-ml.com/problems/240) | medium | 2026-12-14 | [solution](problems/0240-bilinear-image-resizing) |
 | [Binary Cross-Entropy from Logits](https://www.deep-ml.com/problems/1229) | medium | 2026-09-29 | [solution](problems/1229-binary-cross-entropy-from-logits) |
 | [Block-wise FP8 Quantization](https://www.deep-ml.com/problems/234) | medium | 2026-11-22 | [solution](problems/0234-block-wise-fp8-quantization) |
 | [BPE Encode Text Using Merge Table](https://www.deep-ml.com/problems/950) | medium | 2026-11-02 | [solution](problems/0950-bpe-encode-text-using-merge-table) |

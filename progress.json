@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:17:21.360Z",
+  "generated_at": "2026-12-14T16:19:18.666Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3378,6 +3378,19 @@
       "last_pushed_at": "2026-12-13T15:17:20.667Z",
       "language": "python",
       "lines": 20
+    },
+    "problem:240": {
+      "kind": "problem",
+      "id": "240",
+      "title": "Bilinear Image Resizing",
+      "difficulty": "medium",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/240",
+      "path": "problems/0240-bilinear-image-resizing",
+      "first_solved_at": "2026-12-14T16:19:17.550Z",
+      "last_pushed_at": "2026-12-14T16:19:17.550Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }
