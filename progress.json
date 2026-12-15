@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:35:11.836Z",
+  "generated_at": "2026-12-15T05:43:00.680Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3404,6 +3404,19 @@
       "last_pushed_at": "2026-12-14T16:35:09.990Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:1941": {
+      "kind": "problem",
+      "id": "1941",
+      "title": "Gaussian Kernel and Separable Gaussian Blur",
+      "difficulty": "easy",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/1941",
+      "path": "problems/1941-gaussian-kernel-and-separable-gaussian-blur",
+      "first_solved_at": "2026-12-15T05:42:59.566Z",
+      "last_pushed_at": "2026-12-15T05:42:59.566Z",
+      "language": "python",
+      "lines": 59
     }
   }
 }
