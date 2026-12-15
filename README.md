@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**269** solved · 209 problems · 14 labs · 40 math · 6 intuition
+**270** solved · 210 problems · 14 labs · 40 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -139,6 +139,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Embedding Quantization Quality via Cosine Similarity](https://www.deep-ml.com/problems/443) | medium | 2026-11-23 | [solution](problems/0443-embedding-quantization-quality-via-cosine-similarity) |
 | [Entropy & Cross-Entropy](https://www.deep-ml.com/problems/205) | medium | 2026-10-31 | [solution](problems/0205-entropy-cross-entropy) |
 | [Fake Quantization with Straight-Through Estimator](https://www.deep-ml.com/problems/1261) | medium | 2026-12-07 | [solution](problems/1261-fake-quantization-with-straight-through-estimator) |
+| [Gaussian and Laplacian Image Pyramids with Exact Reconstruction](https://www.deep-ml.com/problems/1942) | medium | 2026-12-15 | [solution](problems/1942-gaussian-and-laplacian-image-pyramids-with-exact-reconstruction) |
 | [Gradient Accumulation Over Micro-Batches](https://www.deep-ml.com/problems/912) | medium | 2026-10-10 | [solution](problems/0912-gradient-accumulation-over-micro-batches) |
 | [Gradient Clipping by Norm](https://www.deep-ml.com/problems/909) | medium | 2026-10-09 | [solution](problems/0909-gradient-clipping-by-norm) |
 | [Greedy Streaming Decoder with KV Cache](https://www.deep-ml.com/problems/1055) | medium | 2026-11-14 | [solution](problems/1055-greedy-streaming-decoder-with-kv-cache) |

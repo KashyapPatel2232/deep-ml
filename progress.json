@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:43:00.680Z",
+  "generated_at": "2026-12-15T17:36:38.249Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3417,6 +3417,19 @@
       "last_pushed_at": "2026-12-15T05:42:59.566Z",
       "language": "python",
       "lines": 59
+    },
+    "problem:1942": {
+      "kind": "problem",
+      "id": "1942",
+      "title": "Gaussian and Laplacian Image Pyramids with Exact Reconstruction",
+      "difficulty": "medium",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/1942",
+      "path": "problems/1942-gaussian-and-laplacian-image-pyramids-with-exact-reconstruction",
+      "first_solved_at": "2026-12-15T17:36:37.402Z",
+      "last_pushed_at": "2026-12-15T17:36:37.402Z",
+      "language": "python",
+      "lines": 55
     }
   }
 }
