@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**271** solved · 211 problems · 14 labs · 40 math · 6 intuition
+**272** solved · 211 problems · 14 labs · 41 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -260,6 +260,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Backpropagation and the Chain Rule](https://www.deep-ml.com/math-problems/4) | medium | 2026-09-29 | [solution](math/0004-backpropagation-and-the-chain-rule) |
 | [Covariance and Correlation](https://www.deep-ml.com/math-problems/17) | medium | 2026-10-25 | [solution](math/0017-covariance-and-correlation) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-10-16 | [solution](math/0011-determinants-and-trace) |
+| [Image Gradients and Canny: Magnitude, Orientation, Non-Maximum Suppression and Two Thresholds](https://www.deep-ml.com/math-problems/568) | medium | 2026-12-16 | [solution](math/0568-image-gradients-and-canny-magnitude-orientation-non-maximum-suppression-and-two-thresholds) |
 | [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-10-14 | [solution](math/0024-information-theory-entropy) |
 | [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-10-16 | [solution](math/0012-inverse-and-rank) |
 | [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-10-18 | [solution](math/0034-least-squares-and-the-normal-equations) |
