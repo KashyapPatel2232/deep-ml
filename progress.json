@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:05:33.259Z",
+  "generated_at": "2026-12-16T17:20:33.633Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3454,6 +3454,17 @@
       "path": "math/0568-image-gradients-and-canny-magnitude-orientation-non-maximum-suppression-and-two-thresholds",
       "first_solved_at": "2026-12-16T06:05:32.348Z",
       "last_pushed_at": "2026-12-16T06:05:32.348Z"
+    },
+    "math:569": {
+      "kind": "math",
+      "id": "569",
+      "title": "Harris Corners: The Structure Tensor, Its Eigenvalues and the Corner Score",
+      "difficulty": "medium",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/math-problems/569",
+      "path": "math/0569-harris-corners-the-structure-tensor-its-eigenvalues-and-the-corner-score",
+      "first_solved_at": "2026-12-16T17:20:32.424Z",
+      "last_pushed_at": "2026-12-16T17:20:32.424Z"
     }
   }
 }
