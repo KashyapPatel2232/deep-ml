@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:20:33.633Z",
+  "generated_at": "2026-12-16T17:48:19.916Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3465,6 +3465,19 @@
       "path": "math/0569-harris-corners-the-structure-tensor-its-eigenvalues-and-the-corner-score",
       "first_solved_at": "2026-12-16T17:20:32.424Z",
       "last_pushed_at": "2026-12-16T17:20:32.424Z"
+    },
+    "intuition:find-the-edges": {
+      "kind": "intuition",
+      "id": "find-the-edges",
+      "title": "Find the edges",
+      "difficulty": "easy",
+      "category": "Computer vision",
+      "url": "https://www.deep-ml.com/intuition/find-the-edges",
+      "path": "intuition/find-the-edges-find-the-edges",
+      "first_solved_at": "2026-12-16T17:48:19.158Z",
+      "last_pushed_at": "2026-12-16T17:48:19.158Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
