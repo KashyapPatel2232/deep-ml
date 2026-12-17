@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:48:19.916Z",
+  "generated_at": "2026-12-17T04:36:00.475Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3478,6 +3478,19 @@
       "last_pushed_at": "2026-12-16T17:48:19.158Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:241": {
+      "kind": "problem",
+      "id": "241",
+      "title": "Sobel Edge Detection",
+      "difficulty": "medium",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/241",
+      "path": "problems/0241-sobel-edge-detection",
+      "first_solved_at": "2026-12-17T04:35:59.729Z",
+      "last_pushed_at": "2026-12-17T04:35:59.729Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }
