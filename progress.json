@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:16:08.910Z",
+  "generated_at": "2026-12-17T17:25:56.971Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3501,9 +3501,9 @@
       "url": "https://www.deep-ml.com/problems/68",
       "path": "problems/0068-find-the-column-space-of-a-matrix",
       "first_solved_at": "2026-12-17T17:16:08.159Z",
-      "last_pushed_at": "2026-12-17T17:16:08.159Z",
+      "last_pushed_at": "2026-12-17T17:25:56.217Z",
       "language": "python",
-      "lines": 10
+      "lines": 21
     }
   }
 }
