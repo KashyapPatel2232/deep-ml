@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:37:39.091Z",
+  "generated_at": "2026-12-17T04:40:12.357Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3488,9 +3488,9 @@
       "url": "https://www.deep-ml.com/problems/241",
       "path": "problems/0241-sobel-edge-detection",
       "first_solved_at": "2026-12-17T04:35:59.729Z",
-      "last_pushed_at": "2026-12-17T04:37:38.263Z",
+      "last_pushed_at": "2026-12-17T04:40:11.662Z",
       "language": "python",
-      "lines": 36
+      "lines": 49
     }
   }
 }
