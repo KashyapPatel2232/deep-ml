@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**275** solved · 212 problems · 14 labs · 42 math · 7 intuition
+**276** solved · 213 problems · 14 labs · 42 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -140,6 +140,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Embedding Quantization Quality via Cosine Similarity](https://www.deep-ml.com/problems/443) | medium | 2026-11-23 | [solution](problems/0443-embedding-quantization-quality-via-cosine-similarity) |
 | [Entropy & Cross-Entropy](https://www.deep-ml.com/problems/205) | medium | 2026-10-31 | [solution](problems/0205-entropy-cross-entropy) |
 | [Fake Quantization with Straight-Through Estimator](https://www.deep-ml.com/problems/1261) | medium | 2026-12-07 | [solution](problems/1261-fake-quantization-with-straight-through-estimator) |
+| [Find the column space of a matrix](https://www.deep-ml.com/problems/68) | medium | 2026-12-17 | [solution](problems/0068-find-the-column-space-of-a-matrix) |
 | [Gaussian and Laplacian Image Pyramids with Exact Reconstruction](https://www.deep-ml.com/problems/1942) | medium | 2026-12-15 | [solution](problems/1942-gaussian-and-laplacian-image-pyramids-with-exact-reconstruction) |
 | [Gradient Accumulation Over Micro-Batches](https://www.deep-ml.com/problems/912) | medium | 2026-10-10 | [solution](problems/0912-gradient-accumulation-over-micro-batches) |
 | [Gradient Clipping by Norm](https://www.deep-ml.com/problems/909) | medium | 2026-10-09 | [solution](problems/0909-gradient-clipping-by-norm) |
