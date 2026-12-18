@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**276** solved · 213 problems · 14 labs · 42 math · 7 intuition
+**277** solved · 214 problems · 14 labs · 42 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -211,6 +211,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Train Bigram Language Model as a Neural Network](https://www.deep-ml.com/problems/988) | medium | 2026-11-07 | [solution](problems/0988-train-bigram-language-model-as-a-neural-network) |
 | [Two-Layer MLP Forward Pass](https://www.deep-ml.com/problems/1225) | medium | 2026-09-29 | [solution](problems/1225-two-layer-mlp-forward-pass) |
 | [Build a Transformer Encoder Layer](https://www.deep-ml.com/problems/491) | hard | 2026-11-13 | [solution](problems/0491-build-a-transformer-encoder-layer) |
+| [Canny Edge Detector: Non-Maximum Suppression and Hysteresis](https://www.deep-ml.com/problems/1945) | hard | 2026-12-18 | [solution](problems/1945-canny-edge-detector-non-maximum-suppression-and-hysteresis) |
 | [Combined Token Sampling Pipeline (Temperature + Top-k + Top-p)](https://www.deep-ml.com/problems/419) | hard | 2026-11-17 | [solution](problems/0419-combined-token-sampling-pipeline-temperature-top-k-top-p) |
 | [FP4 Quantization with Microscaling (MXFP4)](https://www.deep-ml.com/problems/427) | hard | 2026-11-22 | [solution](problems/0427-fp4-quantization-with-microscaling-mxfp4) |
 | [Implement a Simple RNN with Backpropagation Through Time (BPTT)](https://www.deep-ml.com/problems/62) | hard | 2026-10-17 | [solution](problems/0062-implement-a-simple-rnn-with-backpropagation-through-time-bptt) |

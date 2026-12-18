@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:25:56.971Z",
+  "generated_at": "2026-12-18T16:09:34.253Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3504,6 +3504,19 @@
       "last_pushed_at": "2026-12-17T17:25:56.217Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:1945": {
+      "kind": "problem",
+      "id": "1945",
+      "title": "Canny Edge Detector: Non-Maximum Suppression and Hysteresis",
+      "difficulty": "hard",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/1945",
+      "path": "problems/1945-canny-edge-detector-non-maximum-suppression-and-hysteresis",
+      "first_solved_at": "2026-12-18T16:09:33.423Z",
+      "last_pushed_at": "2026-12-18T16:09:33.423Z",
+      "language": "python",
+      "lines": 84
     }
   }
 }
