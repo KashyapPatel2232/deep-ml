@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:11:21.017Z",
+  "generated_at": "2026-12-19T11:12:32.273Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3540,9 +3540,9 @@
       "url": "https://www.deep-ml.com/problems/73",
       "path": "problems/0073-calculate-dice-score-for-classification",
       "first_solved_at": "2026-12-19T11:11:19.758Z",
-      "last_pushed_at": "2026-12-19T11:11:19.758Z",
+      "last_pushed_at": "2026-12-19T11:12:31.691Z",
       "language": "python",
-      "lines": 23
+      "lines": 31
     }
   }
 }

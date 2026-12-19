@@ -1,13 +1,22 @@
+import torch
 
-import numpy as np
+def dice_score(y_true: torch.Tensor, y_pred: torch.Tensor) -> float:
+    """
+    Calculate the Dice Score (Sørensen-Dice coefficient) for binary classification.
 
-def dice_score(y_true, y_pred):
+    Args:
+        y_true: Binary tensor of true labels.
+        y_pred: Binary tensor of predicted labels.
+
+    Returns:
+        Dice Score as a float rounded to 3 decimal places.
+    """
     # Write your code here
     TP = 0
     FP = 0
     TN = 0
     FN = 0
-    if sum(y_true) == 0 or sum(y_pred) ==0:
+    if torch.sum(y_true) == 0 or torch.sum(y_pred) ==0:
         return 0.0
     for i in range(len(y_pred)):
         if y_pred[i] == 1 and y_true[i] == 1:
