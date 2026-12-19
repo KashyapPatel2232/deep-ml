@@ -1,18 +1,17 @@
+import torch
 
-import numpy as np
-
-def gini_impurity(y):
+def gini_impurity(y: torch.Tensor) -> float:
     """
-    Calculate Gini Impurity for a list of class labels.
+    Calculate Gini Impurity for a tensor of class labels.
 
-    :param y: List of class labels
+    :param y: 1D Tensor of class labels (integer type)
     :return: Gini Impurity rounded to three decimal places
     """
-    y = np.asarray(y)
-    uniq = np.unique(y)
-    freq = np.zeros_like(uniq)
+    y = torch.tensor(y)
+    uniq = torch.unique(y)
+    freq = torch.zeros_like(uniq)
     for i in range(len(y)):
-        idx = np.where(uniq == y[i])[0]
+        idx = torch.where(uniq == y[i])[0]
         freq[idx] += 1
-    val = 1-np.sum((freq / len(y))**2)
+    val = 1-torch.sum((freq / len(y))**2).item()
     return round(val,3)
