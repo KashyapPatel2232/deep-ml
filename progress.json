@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:29:39.984Z",
+  "generated_at": "2026-12-19T11:30:45.122Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3566,9 +3566,9 @@
       "url": "https://www.deep-ml.com/problems/72",
       "path": "problems/0072-calculate-jaccard-index-for-binary-classification",
       "first_solved_at": "2026-12-19T11:29:39.175Z",
-      "last_pushed_at": "2026-12-19T11:29:39.175Z",
+      "last_pushed_at": "2026-12-19T11:30:44.500Z",
       "language": "python",
-      "lines": 12
+      "lines": 21
     }
   }
 }
