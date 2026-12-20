@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**281** solved · 217 problems · 14 labs · 42 math · 8 intuition
+**282** solved · 217 problems · 14 labs · 43 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -279,6 +279,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Neural Network Derivatives](https://www.deep-ml.com/math-problems/3) | medium | 2026-09-29 | [solution](math/0003-neural-network-derivatives) |
 | [Optimization: Convexity and Critical Points](https://www.deep-ml.com/math-problems/6) | medium | 2026-10-06 | [solution](math/0006-optimization-convexity-and-critical-points) |
 | [Orthogonality and Projections](https://www.deep-ml.com/math-problems/14) | medium | 2026-10-16 | [solution](math/0014-orthogonality-and-projections) |
+| [Polynomial Regression and Step Functions](https://www.deep-ml.com/math-problems/110) | medium | 2026-12-20 | [solution](math/0110-polynomial-regression-and-step-functions) |
 | [Positive Definite Matrices and Quadratic Forms](https://www.deep-ml.com/math-problems/50) | medium | 2026-10-24 | [solution](math/0050-positive-definite-matrices-and-quadratic-forms) |
 | [Regularization and Generalization](https://www.deep-ml.com/math-problems/31) | medium | 2026-10-06 | [solution](math/0031-regularization-and-generalization) |
 | [Sampling and Aliasing: Why You Blur Before You Downsample](https://www.deep-ml.com/math-problems/566) | medium | 2026-12-12 | [solution](math/0566-sampling-and-aliasing-why-you-blur-before-you-downsample) |
