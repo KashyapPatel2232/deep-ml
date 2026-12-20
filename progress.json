@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:32:22.530Z",
+  "generated_at": "2026-12-20T17:41:30.666Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3580,6 +3580,17 @@
       "path": "math/0110-polynomial-regression-and-step-functions",
       "first_solved_at": "2026-12-20T17:32:20.049Z",
       "last_pushed_at": "2026-12-20T17:32:20.049Z"
+    },
+    "math:101": {
+      "kind": "math",
+      "id": "101",
+      "title": "Simpson's Paradox and Confounding",
+      "difficulty": "easy",
+      "category": "Experiments and Causal Inference",
+      "url": "https://www.deep-ml.com/math-problems/101",
+      "path": "math/0101-simpson-s-paradox-and-confounding",
+      "first_solved_at": "2026-12-20T17:41:27.930Z",
+      "last_pushed_at": "2026-12-20T17:41:27.930Z"
     }
   }
 }
