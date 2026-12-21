@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:55:12.180Z",
+  "generated_at": "2026-12-21T14:57:29.574Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3604,6 +3604,19 @@
       "last_pushed_at": "2026-12-21T14:55:11.497Z",
       "language": "python",
       "lines": 22
+    },
+    "problem:67": {
+      "kind": "problem",
+      "id": "67",
+      "title": "Implement Compressed Column Sparse Matrix Format (CSC)",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/67",
+      "path": "problems/0067-implement-compressed-column-sparse-matrix-format-csc",
+      "first_solved_at": "2026-12-21T14:57:28.921Z",
+      "last_pushed_at": "2026-12-21T14:57:28.921Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
