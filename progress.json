@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:41:30.666Z",
+  "generated_at": "2026-12-21T14:53:48.639Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3591,6 +3591,19 @@
       "path": "math/0101-simpson-s-paradox-and-confounding",
       "first_solved_at": "2026-12-20T17:41:27.930Z",
       "last_pushed_at": "2026-12-20T17:41:27.930Z"
+    },
+    "problem:65": {
+      "kind": "problem",
+      "id": "65",
+      "title": "Implement Compressed Row Sparse Matrix (CSR) Format Conversion",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/65",
+      "path": "problems/0065-implement-compressed-row-sparse-matrix-csr-format-conversion",
+      "first_solved_at": "2026-12-21T14:53:47.941Z",
+      "last_pushed_at": "2026-12-21T14:53:47.941Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
