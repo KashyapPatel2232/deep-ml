@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:33:36.063Z",
+  "generated_at": "2026-12-22T17:35:00.353Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3627,9 +3627,9 @@
       "url": "https://www.deep-ml.com/problems/43",
       "path": "problems/0043-implement-ridge-regression-loss-function",
       "first_solved_at": "2026-12-22T17:33:34.992Z",
-      "last_pushed_at": "2026-12-22T17:33:34.992Z",
+      "last_pushed_at": "2026-12-22T17:34:59.573Z",
       "language": "python",
-      "lines": 6
+      "lines": 18
     }
   }
 }
