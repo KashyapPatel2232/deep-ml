@@ -1,6 +1,7 @@
-import math
+import torch
 
-def binomial_probability(n: int, k: int, p: float) -> float:
+
+def binomial_probability(n: int, k: int, p: float) -> torch.Tensor:
     """
     Calculate the probability of exactly k successes in n Bernoulli trials.
     
@@ -10,9 +11,8 @@ def binomial_probability(n: int, k: int, p: float) -> float:
         p: Probability of success on each trial
     
     Returns:
-        Probability of k successes
+        Probability of k successes as a torch.Tensor scalar
     """
-    # Your code here
-    binomial_coeff = math.comb(n, k)
-    prob = binomial_coeff * (p**k) * ((1 - p)**(n-k))
-    return round(prob, 5)
+    dist = torch.distributions.Binomial(total_count=n, probs=p)
+    prob = torch.exp(dist.log_prob(torch.tensor(float(k))))
+    return torch.round(prob * 1e5) / 1e5
