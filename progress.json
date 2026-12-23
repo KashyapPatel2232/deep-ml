@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:32:11.844Z",
+  "generated_at": "2026-12-23T17:33:10.363Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3653,9 +3653,9 @@
       "url": "https://www.deep-ml.com/problems/84",
       "path": "problems/0084-phi-transformation-for-polynomial-features",
       "first_solved_at": "2026-12-23T17:32:10.878Z",
-      "last_pushed_at": "2026-12-23T17:32:10.878Z",
+      "last_pushed_at": "2026-12-23T17:33:09.406Z",
       "language": "python",
-      "lines": 21
+      "lines": 24
     }
   }
 }
