@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:30:17.292Z",
+  "generated_at": "2026-12-24T14:31:02.525Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3679,9 +3679,9 @@
       "url": "https://www.deep-ml.com/problems/108",
       "path": "problems/0108-measure-disorder-in-apple-colors",
       "first_solved_at": "2026-12-24T14:30:16.500Z",
-      "last_pushed_at": "2026-12-24T14:30:16.500Z",
+      "last_pushed_at": "2026-12-24T14:31:01.658Z",
       "language": "python",
-      "lines": 13
+      "lines": 16
     }
   }
 }
