@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:32:40.217Z",
+  "generated_at": "2026-12-25T09:13:25.284Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3695,6 +3695,19 @@
       "last_pushed_at": "2026-12-25T08:32:39.206Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:2608": {
+      "kind": "problem",
+      "id": "2608",
+      "title": "Counting BERT-Base and BERT-Large: 110M and 340M From L, H and A",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/2608",
+      "path": "problems/2608-counting-bert-base-and-bert-large-110m-and-340m-from-l-h-and-a",
+      "first_solved_at": "2026-12-25T09:13:23.735Z",
+      "last_pushed_at": "2026-12-25T09:13:23.735Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }

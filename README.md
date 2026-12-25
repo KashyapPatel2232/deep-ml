@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**291** solved · 225 problems · 14 labs · 44 math · 8 intuition
+**292** solved · 226 problems · 14 labs · 44 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -49,6 +49,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Convert RGB Image to Grayscale](https://www.deep-ml.com/problems/237) | easy | 2026-12-13 | [solution](problems/0237-convert-rgb-image-to-grayscale) |
 | [Cosine LR Schedule with Linear Warmup](https://www.deep-ml.com/problems/910) | easy | 2026-10-09 | [solution](problems/0910-cosine-lr-schedule-with-linear-warmup) |
 | [Count Parameters of a Sequential Model](https://www.deep-ml.com/problems/1218) | easy | 2026-10-04 | [solution](problems/1218-count-parameters-of-a-sequential-model) |
+| [Counting BERT-Base and BERT-Large: 110M and 340M From L, H and A](https://www.deep-ml.com/problems/2608) | easy | 2026-12-25 | [solution](problems/2608-counting-bert-base-and-bert-large-110m-and-340m-from-l-h-and-a) |
 | [Create a Float Tensor from a Python List](https://www.deep-ml.com/problems/880) | easy | 2026-09-27 | [solution](problems/0880-create-a-float-tensor-from-a-python-list) |
 | [Derivatives of Activation Functions](https://www.deep-ml.com/problems/217) | easy | 2026-09-27 | [solution](problems/0217-derivatives-of-activation-functions) |
 | [Detect Overfitting or Underfitting](https://www.deep-ml.com/problems/86) | easy | 2026-12-11 | [solution](problems/0086-detect-overfitting-or-underfitting) |
