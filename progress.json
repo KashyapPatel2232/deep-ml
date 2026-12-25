@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:13:25.284Z",
+  "generated_at": "2026-12-25T10:14:24.512Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3708,6 +3708,19 @@
       "last_pushed_at": "2026-12-25T09:13:23.735Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:2286": {
+      "kind": "problem",
+      "id": "2286",
+      "title": "WordPiece Tokenization by Greedy Longest Match",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/2286",
+      "path": "problems/2286-wordpiece-tokenization-by-greedy-longest-match",
+      "first_solved_at": "2026-12-25T10:14:23.660Z",
+      "last_pushed_at": "2026-12-25T10:14:23.660Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }
