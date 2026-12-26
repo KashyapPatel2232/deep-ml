@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:59:00.339Z",
+  "generated_at": "2026-12-26T16:00:15.991Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3734,6 +3734,19 @@
       "last_pushed_at": "2026-12-26T15:58:59.409Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:96": {
+      "kind": "problem",
+      "id": "96",
+      "title": "Implement the Hard Sigmoid Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/96",
+      "path": "problems/0096-implement-the-hard-sigmoid-activation-function",
+      "first_solved_at": "2026-12-26T16:00:14.625Z",
+      "last_pushed_at": "2026-12-26T16:00:14.625Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
