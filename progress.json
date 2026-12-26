@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:14:24.512Z",
+  "generated_at": "2026-12-26T15:58:46.037Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3721,6 +3721,19 @@
       "last_pushed_at": "2026-12-25T10:14:23.660Z",
       "language": "python",
       "lines": 33
+    },
+    "problem:102": {
+      "kind": "problem",
+      "id": "102",
+      "title": "Implement the Swish Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/102",
+      "path": "problems/0102-implement-the-swish-activation-function",
+      "first_solved_at": "2026-12-26T15:58:45.030Z",
+      "last_pushed_at": "2026-12-26T15:58:45.030Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
