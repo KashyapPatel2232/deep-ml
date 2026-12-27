@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:03:50.577Z",
+  "generated_at": "2026-12-27T08:05:40.176Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3783,9 +3783,9 @@
       "url": "https://www.deep-ml.com/problems/128",
       "path": "problems/0128-dynamic-tanh-normalization-free-transformer-activation",
       "first_solved_at": "2026-12-27T08:03:49.902Z",
-      "last_pushed_at": "2026-12-27T08:03:49.902Z",
+      "last_pushed_at": "2026-12-27T08:05:39.468Z",
       "language": "python",
-      "lines": 6
+      "lines": 16
     }
   }
 }
