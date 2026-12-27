@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:52:00.030Z",
+  "generated_at": "2026-12-27T08:54:41.474Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3796,9 +3796,9 @@
       "url": "https://www.deep-ml.com/problems/132",
       "path": "problems/0132-simulate-markov-chain-transitions",
       "first_solved_at": "2026-12-27T08:51:59.299Z",
-      "last_pushed_at": "2026-12-27T08:51:59.299Z",
+      "last_pushed_at": "2026-12-27T08:54:40.091Z",
       "language": "python",
-      "lines": 12
+      "lines": 21
     }
   }
 }
