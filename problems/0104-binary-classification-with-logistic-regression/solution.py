@@ -1,6 +1,6 @@
-import numpy as np
+import torch
 
-def predict_logistic(X: np.ndarray, weights: np.ndarray, bias: float) -> np.ndarray:
+def predict_logistic(X: torch.Tensor, weights: torch.Tensor, bias: float) -> torch.Tensor:
     """
     Implements binary classification prediction using Logistic Regression.
 
@@ -14,6 +14,5 @@ def predict_logistic(X: np.ndarray, weights: np.ndarray, bias: float) -> np.ndar
     """
     # Your code here
     linear = X @ weights + bias
-    sigmoid_out = np.exp(linear) / (1 + np.exp(linear))
-    out = np.zeros_like(sigmoid_out)
-    return np.where(sigmoid_out >= 0.5, 1.0, out)
+    probs = torch.sigmoid(linear)
+    return (probs >= 0.5).to(torch.int)

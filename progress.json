@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:58:23.111Z",
+  "generated_at": "2026-12-27T08:01:40.329Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3770,9 +3770,9 @@
       "url": "https://www.deep-ml.com/problems/104",
       "path": "problems/0104-binary-classification-with-logistic-regression",
       "first_solved_at": "2026-12-27T07:58:20.377Z",
-      "last_pushed_at": "2026-12-27T07:58:20.377Z",
+      "last_pushed_at": "2026-12-27T08:01:39.368Z",
       "language": "python",
-      "lines": 19
+      "lines": 18
     }
   }
 }
