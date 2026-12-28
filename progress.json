@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:55:53.240Z",
+  "generated_at": "2026-12-28T14:02:58.311Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3825,6 +3825,19 @@
       "last_pushed_at": "2026-12-28T13:55:52.617Z",
       "language": "python",
       "lines": 18
+    },
+    "problem:111": {
+      "kind": "problem",
+      "id": "111",
+      "title": "Compute Pointwise Mutual Information",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/111",
+      "path": "problems/0111-compute-pointwise-mutual-information",
+      "first_solved_at": "2026-12-28T14:02:57.779Z",
+      "last_pushed_at": "2026-12-28T14:02:57.779Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
