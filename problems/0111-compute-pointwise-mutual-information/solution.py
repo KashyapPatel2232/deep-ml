@@ -9,7 +9,7 @@ def compute_pmi(
     total_samples: int,
 ) -> Tensor:
   if joint_counts == 0:
-    return Tensor(float('-inf'))
+    return float('-inf')
 
   joint_counts = Tensor(float(joint_counts))
   total_counts_x = Tensor(float(total_counts_x))
