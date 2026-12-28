@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:54:19.527Z",
+  "generated_at": "2026-12-28T13:55:53.240Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3822,9 +3822,9 @@
       "url": "https://www.deep-ml.com/problems/98",
       "path": "problems/0098-implement-prelu-forward-and-backward-pass",
       "first_solved_at": "2026-12-28T13:54:18.320Z",
-      "last_pushed_at": "2026-12-28T13:54:18.320Z",
+      "last_pushed_at": "2026-12-28T13:55:52.617Z",
       "language": "python",
-      "lines": 30
+      "lines": 18
     }
   }
 }
