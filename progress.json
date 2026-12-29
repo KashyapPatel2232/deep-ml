@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:39:00.417Z",
+  "generated_at": "2026-12-29T13:07:44.817Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3851,6 +3851,17 @@
       "last_pushed_at": "2026-12-29T12:38:59.245Z",
       "language": "python",
       "lines": 32
+    },
+    "math:798": {
+      "kind": "math",
+      "id": "798",
+      "title": "Why BERT Masks: A Bidirectional Model Cannot Use a Standard LM Objective, and What the Ablations Show",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/798",
+      "path": "math/0798-why-bert-masks-a-bidirectional-model-cannot-use-a-standard-lm-objective-and-what-the-ablations-show",
+      "first_solved_at": "2026-12-29T13:07:43.969Z",
+      "last_pushed_at": "2026-12-29T13:07:43.969Z"
     }
   }
 }

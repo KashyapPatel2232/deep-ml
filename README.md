@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**303** solved · 236 problems · 14 labs · 44 math · 9 intuition
+**304** solved · 236 problems · 14 labs · 45 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -311,6 +311,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The Fourier Transform and the Convolution Theorem](https://www.deep-ml.com/math-problems/155) | medium | 2026-12-12 | [solution](math/0155-the-fourier-transform-and-the-convolution-theorem) |
 | [Uniform Quantization: Scale and Zero-Point](https://www.deep-ml.com/math-problems/45) | medium | 2026-11-18 | [solution](math/0045-uniform-quantization-scale-and-zero-point) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-10-03 | [solution](math/0008-vector-norms-and-linear-independence) |
+| [Why BERT Masks: A Bidirectional Model Cannot Use a Standard LM Objective, and What the Ablations Show](https://www.deep-ml.com/math-problems/798) | medium | 2026-12-29 | [solution](math/0798-why-bert-masks-a-bidirectional-model-cannot-use-a-standard-lm-objective-and-what-the-ablations-show) |
 | [Eigendecomposition and SVD](https://www.deep-ml.com/math-problems/16) | hard | 2026-10-24 | [solution](math/0016-eigendecomposition-and-svd) |
 | [KL Divergence](https://www.deep-ml.com/math-problems/25) | hard | 2026-10-14 | [solution](math/0025-kl-divergence) |
 | [Matrix Completion and Missing Values](https://www.deep-ml.com/math-problems/122) | hard | 2026-11-29 | [solution](math/0122-matrix-completion-and-missing-values) |
