@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**302** solved · 235 problems · 14 labs · 44 math · 9 intuition
+**303** solved · 236 problems · 14 labs · 44 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -142,6 +142,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Asymmetric Uniform Quantization with Zero-Point](https://www.deep-ml.com/problems/1254) | medium | 2026-11-19 | [solution](problems/1254-asymmetric-uniform-quantization-with-zero-point) |
 | [BatchNorm1d Forward in Eval Mode](https://www.deep-ml.com/problems/1231) | medium | 2026-10-08 | [solution](problems/1231-batchnorm1d-forward-in-eval-mode) |
 | [Beam Search Decoding](https://www.deep-ml.com/problems/385) | medium | 2026-11-17 | [solution](problems/0385-beam-search-decoding) |
+| [BERT Input Packing and the Masked-LM Loss with Tied Embeddings](https://www.deep-ml.com/problems/1849) | medium | 2026-12-29 | [solution](problems/1849-bert-input-packing-and-the-masked-lm-loss-with-tied-embeddings) |
 | [Bilinear Image Resizing](https://www.deep-ml.com/problems/240) | medium | 2026-12-14 | [solution](problems/0240-bilinear-image-resizing) |
 | [Binary Cross-Entropy from Logits](https://www.deep-ml.com/problems/1229) | medium | 2026-09-29 | [solution](problems/1229-binary-cross-entropy-from-logits) |
 | [Binomial Distribution Probability](https://www.deep-ml.com/problems/79) | medium | 2026-12-22 | [solution](problems/0079-binomial-distribution-probability) |

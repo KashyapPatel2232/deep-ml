@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:13:55.942Z",
+  "generated_at": "2026-12-29T12:39:00.417Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3838,6 +3838,19 @@
       "last_pushed_at": "2026-12-28T14:13:55.299Z",
       "language": "python",
       "lines": 22
+    },
+    "problem:1849": {
+      "kind": "problem",
+      "id": "1849",
+      "title": "BERT Input Packing and the Masked-LM Loss with Tied Embeddings",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/1849",
+      "path": "problems/1849-bert-input-packing-and-the-masked-lm-loss-with-tied-embeddings",
+      "first_solved_at": "2026-12-29T12:38:59.245Z",
+      "last_pushed_at": "2026-12-29T12:38:59.245Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }
