@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**308** solved · 238 problems · 14 labs · 46 math · 10 intuition
+**309** solved · 238 problems · 14 labs · 47 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -281,6 +281,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Expectation and Variance Algebra](https://www.deep-ml.com/math-problems/33) | easy | 2026-10-23 | [solution](math/0033-expectation-and-variance-algebra) |
 | [Gaussian Filtering: Separability, Sigma Versus Kernel Size, and the Cost of Two 1-D Passes](https://www.deep-ml.com/math-problems/567) | easy | 2026-12-13 | [solution](math/0567-gaussian-filtering-separability-sigma-versus-kernel-size-and-the-cost-of-two-1-d-passes) |
 | [Gradient Descent Updates](https://www.deep-ml.com/math-problems/5) | easy | 2026-09-27 | [solution](math/0005-gradient-descent-updates) |
+| [Little's Law: Concurrency, Throughput and Latency](https://www.deep-ml.com/math-problems/162) | easy | 2027-01-01 | [solution](math/0162-little-s-law-concurrency-throughput-and-latency) |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-10-18 | [solution](math/0009-matrix-basics) |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-11-14 | [solution](math/0030-ml-workflow-basics) |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-10-23 | [solution](math/0019-probability-fundamentals) |

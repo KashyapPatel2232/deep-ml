@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:15:55.351Z",
+  "generated_at": "2027-01-01T15:42:16.046Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3912,6 +3912,17 @@
       "last_pushed_at": "2027-01-01T15:11:32.544Z",
       "language": "python",
       "lines": 11
+    },
+    "math:162": {
+      "kind": "math",
+      "id": "162",
+      "title": "Little's Law: Concurrency, Throughput and Latency",
+      "difficulty": "easy",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/162",
+      "path": "math/0162-little-s-law-concurrency-throughput-and-latency",
+      "first_solved_at": "2027-01-01T15:42:15.099Z",
+      "last_pushed_at": "2027-01-01T15:42:15.099Z"
     }
   }
 }
