@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:03:09.126Z",
+  "generated_at": "2027-01-01T15:08:20.244Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3899,6 +3899,19 @@
       "path": "math/0169-cost-per-million-tokens-and-the-break-even-point",
       "first_solved_at": "2027-01-01T15:03:07.457Z",
       "last_pushed_at": "2027-01-01T15:03:07.457Z"
+    },
+    "problem:183": {
+      "kind": "problem",
+      "id": "183",
+      "title": "Calculate Portfolio Variance",
+      "difficulty": "easy",
+      "category": "Financial Engineering",
+      "url": "https://www.deep-ml.com/problems/183",
+      "path": "problems/0183-calculate-portfolio-variance",
+      "first_solved_at": "2027-01-01T15:08:19.416Z",
+      "last_pushed_at": "2027-01-01T15:08:19.416Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
