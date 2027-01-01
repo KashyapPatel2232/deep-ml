@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**306** solved · 237 problems · 14 labs · 45 math · 10 intuition
+**307** solved · 237 problems · 14 labs · 46 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -274,6 +274,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Attention as a Soft Dictionary Lookup](https://www.deep-ml.com/math-problems/133) | easy | 2026-11-23 | [solution](math/0133-attention-as-a-soft-dictionary-lookup) |
+| [Cost per Million Tokens and the Break-Even Point](https://www.deep-ml.com/math-problems/169) | easy | 2027-01-01 | [solution](math/0169-cost-per-million-tokens-and-the-break-even-point) |
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-09-27 | [solution](math/0001-derivatives-and-gradients) |
 | [Descriptive Statistics](https://www.deep-ml.com/math-problems/18) | easy | 2026-11-14 | [solution](math/0018-descriptive-statistics) |
 | [Expectation and Variance Algebra](https://www.deep-ml.com/math-problems/33) | easy | 2026-10-23 | [solution](math/0033-expectation-and-variance-algebra) |
