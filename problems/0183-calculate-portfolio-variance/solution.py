@@ -1,17 +1,11 @@
-import numpy as np
+import torch
 
 def calculate_portfolio_variance(cov_matrix: list[list[float]], weights: list[float]) -> float:
     """
-    Calculate the variance of a portfolio.
-
-    Args:
-        cov_matrix (list[list[float]]): Covariance matrix of asset returns.
-        weights (list[float]): Portfolio weights.
-
-    Returns:
-        float: Portfolio variance.
+    Calculate the variance of a portfolio using PyTorch.
     """
+    # Convert inputs to tensors
+    cov_matrix = torch.tensor(cov_matrix, dtype=torch.float)
+    weights = torch.tensor(weights, dtype=torch.float)
     # Your code here
-    cov_matrix = np.asarray(cov_matrix)
-    weights = np.asarray(weights)
-    return weights.T @ cov_matrix @ weights
+    return (weights @ cov_matrix @ weights).item()
