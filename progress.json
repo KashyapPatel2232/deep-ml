@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:42:16.046Z",
+  "generated_at": "2027-01-02T09:29:56.595Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -3923,6 +3923,17 @@
       "path": "math/0162-little-s-law-concurrency-throughput-and-latency",
       "first_solved_at": "2027-01-01T15:42:15.099Z",
       "last_pushed_at": "2027-01-01T15:42:15.099Z"
+    },
+    "math:799": {
+      "kind": "math",
+      "id": "799",
+      "title": "BERT's 80/10/10 Rule: The Pre-Train / Fine-Tune Mismatch, What the Encoder Can Infer, and the Masking Ablation",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/799",
+      "path": "math/0799-bert-s-80-10-10-rule-the-pre-train-fine-tune-mismatch-what-the-encoder-can-infer-and-the-masking-ablation",
+      "first_solved_at": "2027-01-02T09:29:55.760Z",
+      "last_pushed_at": "2027-01-02T09:29:55.760Z"
     }
   }
 }

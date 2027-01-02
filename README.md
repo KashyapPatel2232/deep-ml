@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**309** solved · 238 problems · 14 labs · 47 math · 10 intuition
+**310** solved · 238 problems · 14 labs · 48 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -288,6 +288,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Simpson's Paradox and Confounding](https://www.deep-ml.com/math-problems/101) | easy | 2026-12-20 | [solution](math/0101-simpson-s-paradox-and-confounding) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-10-03 | [solution](math/0007-vector-operations) |
 | [Backpropagation and the Chain Rule](https://www.deep-ml.com/math-problems/4) | medium | 2026-09-29 | [solution](math/0004-backpropagation-and-the-chain-rule) |
+| [BERT's 80/10/10 Rule: The Pre-Train / Fine-Tune Mismatch, What the Encoder Can Infer, and the Masking Ablation](https://www.deep-ml.com/math-problems/799) | medium | 2027-01-02 | [solution](math/0799-bert-s-80-10-10-rule-the-pre-train-fine-tune-mismatch-what-the-encoder-can-infer-and-the-masking-ablation) |
 | [Covariance and Correlation](https://www.deep-ml.com/math-problems/17) | medium | 2026-10-25 | [solution](math/0017-covariance-and-correlation) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-10-16 | [solution](math/0011-determinants-and-trace) |
 | [Harris Corners: The Structure Tensor, Its Eigenvalues and the Corner Score](https://www.deep-ml.com/math-problems/569) | medium | 2026-12-16 | [solution](math/0569-harris-corners-the-structure-tensor-its-eigenvalues-and-the-corner-score) |
